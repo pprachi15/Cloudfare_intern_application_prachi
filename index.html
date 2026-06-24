@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prachi (Eva) — Sales PM Intern, AI Innovation | Cloudflare</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#F6821F;--orange-dark:#D4691A;--orange-light:#F9A050;
+    --black:#0A0A0A;--near-black:#111111;--dark:#181818;
+    --white:#FFFFFF;--w80:rgba(255,255,255,0.8);--w50:rgba(255,255,255,0.5);
+    --border:rgba(255,255,255,0.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--black);color:var(--white);overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+
+  /* NAV */
+  nav{position:fixed;top:0;left:0;right:0;z-index:200;height:56px;padding:0 40px;display:flex;align-items:center;justify-content:space-between;background:rgba(10,10,10,0.93);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);}
+  .nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+  .nav-word{font-size:17px;font-weight:700;color:var(--white);letter-spacing:-0.3px;}
+  .nav-right{display:flex;gap:10px;align-items:center;}
+  .btn-ghost{font-size:13px;font-weight:500;color:var(--w80);border:1px solid rgba(255,255,255,0.2);padding:7px 16px;border-radius:100px;text-decoration:none;transition:border-color .15s;}
+  .btn-ghost:hover{border-color:rgba(255,255,255,0.5);color:var(--white);}
+  .btn-orange-sm{font-size:13px;font-weight:700;color:var(--black);background:var(--orange);padding:8px 18px;border-radius:100px;text-decoration:none;transition:background .15s;}
+  .btn-orange-sm:hover{background:var(--orange-light);}
+
+  /* HERO */
+  .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:100px 40px 60px;overflow:hidden;background:var(--black);}
+  #globe-canvas{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:100%;height:100%;pointer-events:none;opacity:0.65;}
+  .hero-inner{position:relative;z-index:2;text-align:center;max-width:860px;}
+  .hero-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(246,130,31,0.12);border:1px solid rgba(246,130,31,0.3);color:var(--orange-light);font-size:12px;font-weight:600;padding:6px 16px;border-radius:100px;margin-bottom:28px;letter-spacing:0.3px;}
+  .pill-dot{width:6px;height:6px;border-radius:50%;background:var(--orange);animation:glow 2s infinite;}
+  @keyframes glow{0%,100%{box-shadow:0 0 4px var(--orange);}50%{box-shadow:0 0 12px var(--orange);}}
+  .hero-h1{font-size:clamp(42px,6vw,78px);font-weight:800;line-height:1.0;letter-spacing:-2.5px;color:var(--white);margin-bottom:24px;}
+  .hero-h1 .o{color:var(--orange);}
+  .hero-p{font-size:17px;line-height:1.7;color:var(--w50);max-width:540px;margin:0 auto 36px;}
+  .hero-p strong{color:var(--w80);font-weight:600;}
+  .hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:64px;}
+  .btn-o{font-size:15px;font-weight:700;color:var(--black);background:var(--orange);padding:13px 28px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 20px rgba(246,130,31,0.35);transition:background .15s,transform .15s;}
+  .btn-o:hover{background:var(--orange-light);transform:translateY(-2px);}
+  .btn-d{font-size:15px;font-weight:600;color:var(--w80);background:rgba(255,255,255,0.08);padding:13px 28px;border-radius:100px;text-decoration:none;border:1px solid rgba(255,255,255,0.15);transition:background .15s;}
+  .btn-d:hover{background:rgba(255,255,255,0.14);}
+
+  /* FLOATING CARDS */
+  .cards-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:560px;margin:0 auto;}
+  .f-card{background:rgba(18,18,18,0.97);border:1px solid rgba(255,255,255,0.1);border-radius:10px;padding:14px 16px;backdrop-filter:blur(8px);}
+  .f-card:nth-child(1){animation:f1 6s ease-in-out infinite;}
+  .f-card:nth-child(2){animation:f2 7s ease-in-out infinite .8s;}
+  .f-card:nth-child(3){animation:f3 5.5s ease-in-out infinite 1.6s;}
+  .f-card:nth-child(4){animation:f1 8s ease-in-out infinite .4s;}
+  @keyframes f1{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+  @keyframes f2{0%,100%{transform:translateY(0) rotate(-.4deg);}50%{transform:translateY(-10px) rotate(.2deg);}}
+  @keyframes f3{0%,100%{transform:translateY(0) rotate(.4deg);}50%{transform:translateY(-7px) rotate(-.2deg);}}
+  .fc-status{display:flex;align-items:center;gap:6px;margin-bottom:6px;}
+  .fc-dot{width:7px;height:7px;border-radius:50%;}
+  .fc-dot.g{background:#4EC994;} .fc-dot.o{background:var(--orange);}
+  .fc-badge{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;}
+  .fc-title{font-size:12px;font-weight:600;color:var(--white);margin-bottom:3px;}
+  .fc-body{font-size:11px;color:var(--w50);line-height:1.4;}
+  .fc-metric{font-size:11px;color:var(--orange);font-weight:600;margin-top:4px;}
+
+  /* TICKER */
+  .ticker-wrap{background:var(--dark);padding:12px 0;overflow:hidden;white-space:nowrap;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+  .t-track{display:inline-flex;animation:ticker 28s linear infinite;}
+  .t-track:hover{animation-play-state:paused;}
+  .t-item{display:inline-flex;align-items:center;gap:9px;padding:0 26px;border-right:1px solid var(--border);}
+  .t-item svg{width:14px;height:14px;display:block;flex-shrink:0;}
+  .t-label{font-size:12px;font-weight:600;color:rgba(255,255,255,0.38);white-space:nowrap;}
+  .t-item:hover .t-label{color:var(--orange);}
+  @keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+  /* SECTIONS */
+  .sec{padding:88px 40px;}.inner{max-width:1080px;margin:0 auto;}
+  .eye{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--orange);margin-bottom:12px;}
+  .sh{font-size:clamp(26px,3.5vw,44px);font-weight:800;letter-spacing:-1.5px;line-height:1.08;margin-bottom:14px;}
+  .sh .o{color:var(--orange);}
+  .sp{font-size:16px;color:var(--w50);line-height:1.7;max-width:540px;margin-bottom:48px;}
+
+  /* STATS */
+  .stats-row{display:flex;background:var(--dark);border-radius:14px;border:1px solid var(--border);overflow:hidden;margin-bottom:56px;}
+  .sc{flex:1;padding:26px 20px;text-align:center;border-right:1px solid var(--border);}
+  .sc:last-child{border-right:none;}
+  .sn{font-size:34px;font-weight:800;letter-spacing:-2px;color:var(--orange);line-height:1;}
+  .sl{font-size:11px;color:var(--w50);margin-top:6px;line-height:1.4;}
+
+  /* JD MAPPING */
+  .jd-rows{display:flex;flex-direction:column;gap:10px;}
+  .jd-row{display:grid;grid-template-columns:1fr 1fr;background:var(--dark);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+  .jd-left{padding:22px 22px;border-right:1px solid var(--border);}
+  .jd-right{padding:22px 22px;}
+  .jd-tag{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:8px;}
+  .jd-tag.ask{color:var(--orange);}
+  .jd-tag.proof{color:rgba(255,255,255,0.3);}
+  .jd-text{font-size:13px;line-height:1.6;}
+  .jd-left .jd-text{color:var(--w80);font-weight:500;}
+  .jd-right .jd-text{color:var(--w50);}
+
+  /* FIT GRID */
+  .fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  .fc2{background:var(--dark);border:1px solid var(--border);border-radius:14px;padding:32px;transition:border-color .2s,transform .2s;position:relative;overflow:hidden;}
+  .fc2::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--orange),var(--orange-light));transform:scaleX(0);transform-origin:left;transition:transform .3s;}
+  .fc2:hover::before{transform:scaleX(1);}
+  .fc2:hover{border-color:rgba(246,130,31,0.3);transform:translateY(-3px);}
+  .fc2.feat{background:linear-gradient(140deg,#1A0D00,#271200);border-color:rgba(246,130,31,0.2);}
+  .fc2.feat::before{transform:scaleX(1);}
+  .fc2-icon{width:42px;height:42px;border-radius:10px;background:rgba(246,130,31,0.1);border:1px solid rgba(246,130,31,0.2);display:flex;align-items:center;justify-content:center;margin-bottom:16px;}
+  .fc2-icon svg{width:20px;height:20px;}
+  .fc2-tag{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--orange);margin-bottom:8px;}
+  .fc2-title{font-size:17px;font-weight:700;letter-spacing:-0.3px;line-height:1.25;margin-bottom:11px;color:var(--white);}
+  .fc2-body{font-size:13px;color:var(--w50);line-height:1.7;margin-bottom:12px;}
+  .fc2-callout{background:rgba(246,130,31,0.07);border-left:3px solid var(--orange);border-radius:0 8px 8px 0;padding:11px 14px;font-size:12px;font-style:italic;color:var(--w80);line-height:1.6;}
+  .m-row{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap;}
+  .m-box{flex:1;min-width:68px;background:rgba(246,130,31,0.08);border:1px solid rgba(246,130,31,0.15);border-radius:9px;padding:10px;text-align:center;}
+  .m-val{font-size:18px;font-weight:800;letter-spacing:-0.8px;color:var(--orange);line-height:1;}
+  .m-lbl{font-size:10px;color:var(--w50);margin-top:2px;line-height:1.3;}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+  .tag{font-size:11px;font-weight:500;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:var(--w50);padding:3px 10px;border-radius:100px;}
+
+  /* READROOM */
+  .rr-wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+  .rr-screen{background:#0F0F0F;border:1px solid rgba(246,130,31,0.2);border-radius:12px;overflow:hidden;box-shadow:0 8px 40px rgba(246,130,31,0.08);}
+  .rr-bar{background:#1A1A1A;padding:10px 14px;display:flex;align-items:center;gap:6px;border-bottom:1px solid rgba(255,255,255,0.06);}
+  .rr-dot{width:10px;height:10px;border-radius:50%;}
+  .rr-ttl{font-size:11px;color:var(--w50);margin:0 auto;font-family:monospace;}
+  .rr-soon{font-size:9px;font-weight:700;background:rgba(246,130,31,0.2);color:var(--orange);border:1px solid rgba(246,130,31,0.35);padding:2px 7px;border-radius:100px;letter-spacing:0.5px;}
+  .rr-body{padding:18px;}
+  .rr-hdr{font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--orange);margin-bottom:10px;}
+  .rr-row{display:flex;justify-content:space-between;align-items:center;padding:9px 11px;background:rgba(255,255,255,0.03);border-radius:7px;margin-bottom:7px;border:1px solid rgba(255,255,255,0.05);}
+  .rr-name{font-size:12px;font-weight:600;color:var(--white);}
+  .rr-meta{font-size:10px;color:var(--w50);}
+  .rr-badge{font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;}
+  .rr-badge.hot{background:rgba(246,130,31,0.2);color:var(--orange);border:1px solid rgba(246,130,31,0.3);}
+  .rr-badge.warm{background:rgba(78,201,148,0.15);color:#4EC994;border:1px solid rgba(78,201,148,0.3);}
+  .rr-badge.new{background:rgba(255,255,255,0.07);color:var(--w50);border:1px solid rgba(255,255,255,0.1);}
+  .rr-insight{margin-top:10px;background:rgba(246,130,31,0.06);border:1px solid rgba(246,130,31,0.15);border-radius:8px;padding:11px 13px;}
+  .rr-il{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--orange);margin-bottom:5px;}
+  .rr-it{font-size:11px;color:var(--w50);line-height:1.5;}
+
+  /* WHY GRID */
+  .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+  .wc{background:var(--dark);border:1px solid var(--border);border-radius:14px;padding:30px;transition:border-color .2s,transform .2s;}
+  .wc:hover{border-color:rgba(246,130,31,0.3);transform:translateY(-3px);}
+  .wc-num{font-size:40px;font-weight:900;letter-spacing:-3px;color:var(--orange);opacity:0.18;line-height:1;margin-bottom:10px;}
+  .wc-title{font-size:16px;font-weight:700;color:var(--white);margin-bottom:9px;letter-spacing:-0.2px;}
+  .wc-body{font-size:13px;color:var(--w50);line-height:1.7;}
+  .wc-body strong{color:var(--w80);font-weight:600;}
+
+  /* ORANGE CTA */
+  .cta-sec{background:var(--orange);padding:88px 40px;text-align:center;position:relative;overflow:hidden;}
+  .cta-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(0,0,0,0.12) 1px,transparent 1px);background-size:16px 16px;pointer-events:none;}
+  .cta-h{font-size:clamp(26px,4vw,46px);font-weight:800;letter-spacing:-1.5px;color:var(--black);max-width:680px;margin:0 auto 14px;line-height:1.05;position:relative;z-index:1;}
+  .cta-p{font-size:16px;color:rgba(0,0,0,0.6);max-width:440px;margin:0 auto 32px;line-height:1.6;position:relative;z-index:1;}
+  .cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+  .btn-blk{font-size:15px;font-weight:700;color:var(--white);background:var(--black);padding:13px 28px;border-radius:100px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:opacity .15s;}
+  .btn-blk:hover{opacity:.85;}
+  .btn-wht{font-size:15px;font-weight:600;color:var(--black);background:white;padding:13px 28px;border-radius:100px;text-decoration:none;transition:opacity .15s;}
+  .btn-wht:hover{opacity:.88;}
+  .cta-meta{margin-top:22px;font-size:12px;color:rgba(0,0,0,0.5);display:flex;gap:20px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+  .cta-meta a{color:rgba(0,0,0,0.6);text-decoration:none;}
+  .cta-meta a:hover{color:var(--black);}
+
+  /* FOOTER */
+  footer{background:var(--near-black);padding:22px 40px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:rgba(255,255,255,0.28);flex-wrap:wrap;gap:10px;border-top:1px solid var(--border);}
+  footer a{color:rgba(255,255,255,0.28);text-decoration:none;}footer a:hover{color:rgba(255,255,255,0.55);}
+
+  /* FADE */
+  .fu{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease;}
+  .fu.vis{opacity:1;transform:none;}
+
+  @media(max-width:900px){
+    nav{padding:0 20px;}
+    .hero{padding:100px 20px 60px;}
+    .sec{padding:64px 20px;}
+    .fit-grid,.why-grid,.rr-wrap,.jd-row{grid-template-columns:1fr;}
+    .jd-left{border-right:none;border-bottom:1px solid var(--border);}
+    .stats-row{flex-wrap:wrap;}
+    .sc{min-width:50%;border-bottom:1px solid var(--border);}
+    footer{padding:20px;flex-direction:column;align-items:flex-start;}
+    .cta-sec{padding:64px 20px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand">
+    <svg width="36" height="22" viewBox="0 0 80 50" fill="none">
+      <path d="M52 36H20C13.4 36 8 30.6 8 24C8 17.9 12.6 12.8 18.5 12.1C18.2 11.1 18 10 18 9C18 3.5 22.5-1 28-1C31.8-1 35.1 1.1 36.9 4.2C38.5 3.5 40.2 3 42 3C50.8 3 58 10.2 58 19C58 19.7 57.9 20.4 57.8 21H59C65.1 21 70 25.9 70 32C70 38.1 65.1 43 59 43H52V36Z" fill="#F6821F"/>
+    </svg>
+    <span class="nav-word">Cloudflare</span>
+  </a>
+  <div class="nav-right">
+    <a href="https://www.linkedin.com/in/prachi-eva/" target="_blank" class="btn-ghost">LinkedIn</a>
+    <a href="mailto:pprachi1510@gmail.com" class="btn-orange-sm">Contact Prachi</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <canvas id="globe-canvas"></canvas>
+  <div class="hero-inner">
+    <div class="hero-pill"><div class="pill-dot"></div>Sales PM Intern · AI Innovation · Fall 2026</div>
+    <h1 class="hero-h1">
+      I map processes.<br>
+      I automate workflows.<br>
+      <span class="o">I ship AI tools.</span>
+    </h1>
+    <p class="hero-p">
+      Hi, I'm Prachi. I built operational systems at Tesla for <strong>13 Fortune 500 customers</strong>, automated 40+ enterprise workflows at Cal State, and shipped an AI product from scratch. Here is exactly why I fit Cloudflare's Revenue org.
+    </p>
+    <div class="hero-btns">
+      <a href="mailto:pprachi1510@gmail.com" class="btn-o">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+        Contact Prachi
+      </a>
+      <a href="https://www.linkedin.com/in/prachi-eva/" target="_blank" class="btn-d">View LinkedIn</a>
+    </div>
+    <div class="cards-grid">
+      <div class="f-card">
+        <div class="fc-status"><div class="fc-dot g"></div><span class="fc-badge" style="color:#4EC994;">RESOLVED</span></div>
+        <div class="fc-title">SQL Automation Deployed</div>
+        <div class="fc-body">40+ ad hoc reports automated quarterly</div>
+        <div class="fc-metric">58% faster turnaround</div>
+      </div>
+      <div class="f-card">
+        <div class="fc-status"><div class="fc-dot o"></div><span class="fc-badge" style="color:var(--orange);">SHIPPED</span></div>
+        <div class="fc-title">ReadRoom MVP Built</div>
+        <div class="fc-body">AI workplace intelligence · Public launch coming soon</div>
+        <div class="fc-metric">Anthropic API · GitHub Pages</div>
+      </div>
+      <div class="f-card">
+        <div class="fc-status"><div class="fc-dot g"></div><span class="fc-badge" style="color:#4EC994;">COMPLETED</span></div>
+        <div class="fc-title">Enterprise Onboarding Done</div>
+        <div class="fc-body">13 Fortune 500 customers at Tesla</div>
+        <div class="fc-metric">UPS · FedEx · PepsiCo</div>
+      </div>
+      <div class="f-card">
+        <div class="fc-status"><div class="fc-dot g"></div><span class="fc-badge" style="color:#4EC994;">COMPLETED</span></div>
+        <div class="fc-title">$9M+ Analysis Delivered</div>
+        <div class="fc-body">Evaluated institutional funding, found leakage</div>
+        <div class="fc-metric">Exec recommendations acted on</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="t-track">
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><polyline points="10 12 14 8 10 4"/><polyline points="6 4 2 8 6 12"/></svg><span class="t-label">Process Automation</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M2 6h12M6 14V6"/></svg><span class="t-label">Operational Playbooks</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg><span class="t-label">Agile Project Management</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><ellipse cx="8" cy="4" rx="6" ry="2"/><path d="M14 8c0 1.1-2.69 2-6 2S2 9.1 2 8M2 4v8c0 1.1 2.69 2 6 2s6-.9 6-2V4"/></svg><span class="t-label">SQL &amp; Python</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><polygon points="8 1 10 6 15 6 11 9.5 12.5 14.5 8 11.5 3.5 14.5 5 9.5 1 6 6 6 8 1"/></svg><span class="t-label">AI Tool Development</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M13 2H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1zM5 6h6M5 9h4"/></svg><span class="t-label">Tech Stack Analysis</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="14" x2="12" y2="7"/><line x1="8" y1="14" x2="8" y2="3"/><line x1="4" y1="14" x2="4" y2="9"/></svg><span class="t-label">KPI Dashboards</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M8 2L14 5V11L8 14L2 11V5L8 2Z"/></svg><span class="t-label">Cross-functional GTM</span></div>
+    <!-- duplicate -->
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><polyline points="10 12 14 8 10 4"/><polyline points="6 4 2 8 6 12"/></svg><span class="t-label">Process Automation</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="12" height="12" rx="2"/><path d="M2 6h12M6 14V6"/></svg><span class="t-label">Operational Playbooks</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5v3l2 2"/></svg><span class="t-label">Agile Project Management</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><ellipse cx="8" cy="4" rx="6" ry="2"/><path d="M14 8c0 1.1-2.69 2-6 2S2 9.1 2 8M2 4v8c0 1.1 2.69 2 6 2s6-.9 6-2V4"/></svg><span class="t-label">SQL &amp; Python</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><polygon points="8 1 10 6 15 6 11 9.5 12.5 14.5 8 11.5 3.5 14.5 5 9.5 1 6 6 6 8 1"/></svg><span class="t-label">AI Tool Development</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M13 2H3a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1zM5 6h6M5 9h4"/></svg><span class="t-label">Tech Stack Analysis</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><line x1="12" y1="14" x2="12" y2="7"/><line x1="8" y1="14" x2="8" y2="3"/><line x1="4" y1="14" x2="4" y2="9"/></svg><span class="t-label">KPI Dashboards</span></div>
+    <div class="t-item"><svg viewBox="0 0 16 16" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M8 2L14 5V11L8 14L2 11V5L8 2Z"/></svg><span class="t-label">Cross-functional GTM</span></div>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="sec" style="padding-bottom:0;">
+  <div class="inner">
+    <div class="stats-row fu">
+      <div class="sc"><div class="sn"><span class="counter" data-target="9" data-prefix="$" data-suffix="M+">$0M+</span></div><div class="sl">Budget evaluated and<br>presented to executives</div></div>
+      <div class="sc"><div class="sn"><span class="counter" data-target="13">0</span></div><div class="sl">Fortune 500 customers<br>onboarded at Tesla</div></div>
+      <div class="sc"><div class="sn"><span class="counter" data-target="58" data-suffix="%">0%</span></div><div class="sl">Faster reporting via<br>SQL automation</div></div>
+      <div class="sc"><div class="sn"><span class="counter" data-target="23">0</span></div><div class="sl">Campus BI migration<br>led in production</div></div>
+      <div class="sc"><div class="sn"><span class="counter" data-target="120" data-prefix="$" data-suffix="K">$0K</span></div><div class="sl">Annual licensing costs<br>cut via build vs buy</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- JD MAPPING -->
+<section class="sec" style="background:var(--near-black);border-top:1px solid var(--border);">
+  <div class="inner">
+    <div class="eye">Your Job Description</div>
+    <h2 class="sh fu">Your requirements. <span class="o">My proof for each one.</span></h2>
+    <p class="sp fu">Every responsibility from the posting mapped to something already delivered.</p>
+    <div class="jd-rows fu">
+
+      <div class="jd-row">
+        <div class="jd-left">
+          <div class="jd-tag ask">You need</div>
+          <div class="jd-text">Coordinate activities, track milestones, assist with deliverables, documentation, and reporting</div>
+        </div>
+        <div class="jd-right">
+          <div class="jd-tag proof">Delivered</div>
+          <div class="jd-text">At Tesla I coordinated milestones and deliverables across 5 functions simultaneously for 13 enterprise customers. I owned all documentation, progress reports, and meeting notes for a program that scaled from 0 to production in one semester.</div>
+        </div>
+      </div>
+
+      <div class="jd-row">
+        <div class="jd-left">
+          <div class="jd-tag ask">You need</div>
+          <div class="jd-text">Map, analyze, and document existing partner processes to create visual playbooks and internal wikis</div>
+        </div>
+        <div class="jd-right">
+          <div class="jd-tag proof">Delivered</div>
+          <div class="jd-text">I built end-to-end operational playbooks for Tesla's Semi fleet program: onboarding SOPs, training workflows, service escalation processes, and payment reconciliation documentation across UPS, FedEx, and PepsiCo accounts.</div>
+        </div>
+      </div>
+
+      <div class="jd-row">
+        <div class="jd-left">
+          <div class="jd-tag ask">You need</div>
+          <div class="jd-text">Research and prioritize AI use cases. Automate manual, repetitive tasks using no-code platforms and AI tools.</div>
+        </div>
+        <div class="jd-right">
+          <div class="jd-tag proof">Delivered</div>
+          <div class="jd-text">I automated 40+ quarterly SQL workflows at Cal State, cutting turnaround 58%. At Purdue I built and deployed an AI chatbot using no-code and API tools. I evaluate and prioritize LLM use cases for automation as part of my current role.</div>
+        </div>
+      </div>
+
+      <div class="jd-row">
+        <div class="jd-left">
+          <div class="jd-tag ask">You need</div>
+          <div class="jd-text">Contribute to build vs. buy evaluations for new tools. Collaborate with IT and engineering to prototype and validate AI solutions.</div>
+        </div>
+        <div class="jd-right">
+          <div class="jd-tag proof">Delivered</div>
+          <div class="jd-text">I led the build vs. buy evaluation migrating 23 Cal State campuses from Oracle to Snowflake and AWS. I worked directly with IT to validate architecture, cutting $120K in annual licensing. I also prototyped ReadRoom end-to-end using the Anthropic API.</div>
+        </div>
+      </div>
+
+      <div class="jd-row">
+        <div class="jd-left">
+          <div class="jd-tag ask">You need</div>
+          <div class="jd-text">Synthesize findings and data into clear, measurable recommendations aligned with business outcomes</div>
+        </div>
+        <div class="jd-right">
+          <div class="jd-tag proof">Delivered</div>
+          <div class="jd-text">I evaluated $9M+ in institutional funding, identified revenue leakage and underallocation, and presented findings to university executives who changed how capital was allocated. Every recommendation was backed by data and tied to measurable outcomes.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FIT HIGHLIGHTS -->
+<section class="sec">
+  <div class="inner">
+    <div class="eye">What Makes This Application Different</div>
+    <h2 class="sh fu">Four angles that are <span class="o">hard to find in one candidate.</span></h2>
+    <div class="fit-grid fu">
+
+      <div class="fc2 feat">
+        <div class="fc2-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <div class="fc2-tag">Customer + Operator + Builder</div>
+        <div class="fc2-title">I have been the enterprise customer, the operator, and the AI builder. Most candidates have one of these.</div>
+        <div class="fc2-body">At Tesla I sat across the table from UPS, FedEx, and PepsiCo as the person accountable for making the product work for them. At Cal State I was the operator running 23-institution infrastructure. At Purdue I am the builder shipping AI tools. Cloudflare's AI Innovation role needs all three angles simultaneously.</div>
+        <div class="fc2-callout">Understanding what enterprise RevOps teams actually need versus what sounds good in a process doc is rare. I have run operations under that pressure.</div>
+      </div>
+
+      <div class="fc2">
+        <div class="fc2-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <div class="fc2-tag">83% Is Not a Class Project</div>
+        <div class="fc2-title">I wrote product requirements that became real outcomes for Fortune 500 operators.</div>
+        <div class="fc2-body">At Tesla I owned the PRDs for a predictive fleet management platform targeting 83% truck downtime reduction for UPS, FedEx, and PepsiCo. It shipped. It was adopted by leadership for executive OKR reporting. I understand what it takes to move a requirement into a result that enterprise customers depend on.</div>
+        <div class="m-row">
+          <div class="m-box"><div class="m-val">83%</div><div class="m-lbl">Target downtime reduction via PRD</div></div>
+          <div class="m-box"><div class="m-val">13</div><div class="m-lbl">F500 customers</div></div>
+        </div>
+      </div>
+
+      <div class="fc2">
+        <div class="fc2-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/><line x1="11" y1="8" x2="11" y2="14"/></svg></div>
+        <div class="fc2-tag">Already Doing It</div>
+        <div class="fc2-title">AI automation of enterprise workflows is not a career goal. It is my current job.</div>
+        <div class="fc2-body">Right now at Purdue I am identifying AI use cases, evaluating LLM tools, building chatbots, and automating workflows. My graduate research examines how AI agents reshape enterprise operations. Cloudflare does not need to teach me what agentic AI means for organizations. I am inside that question every day.</div>
+        <div class="tags"><span class="tag">Active LLM evaluation</span><span class="tag">AI chatbot deployed</span><span class="tag">Graduate AI research</span></div>
+      </div>
+
+      <div class="fc2">
+        <div class="fc2-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F6821F" stroke-width="1.5" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="fc2-tag">Technical + Business Bridge</div>
+        <div class="fc2-title">BS in Computer Science. MS in Engineering Management. I sit at both tables.</div>
+        <div class="fc2-body">My CS degree means I understand what IT and engineering teams are building and why it is hard. My Engineering Management graduate program adds the business and operational lens. I led a 23-campus Snowflake and AWS migration directly with IT. I do not need things translated in either direction.</div>
+        <div class="tags"><span class="tag">BS Computer Science</span><span class="tag">MS Engineering Management</span><span class="tag">Enterprise IT collaboration</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- READROOM -->
+<section class="sec" style="background:var(--near-black);border-top:1px solid var(--border);">
+  <div class="inner">
+    <div class="rr-wrap">
+      <div>
+        <div class="eye">AI Product Built from Scratch</div>
+        <h2 class="sh fu">ReadRoom</h2>
+        <p style="font-size:16px;color:var(--w50);line-height:1.7;margin-bottom:14px;"><strong style="color:var(--white);">The problem:</strong> New employees and PMs waste their first weeks guessing who people are, how they communicate, and what was discussed before. That gap costs onboarding time and execution speed. I experienced this firsthand at Tesla.</p>
+        <p style="font-size:15px;color:var(--w50);line-height:1.7;margin-bottom:14px;"><strong style="color:var(--white);">What it does:</strong> ReadRoom pulls together relationship history, communication profiles, open action items, and calendar context into a single AI-powered Pre-Meeting Brief. Five features: Pre-Meeting Brief, People Directory, Collaboration History, Action Items, and Smart Import.</p>
+        <p style="font-size:14px;color:var(--w50);line-height:1.7;margin-bottom:14px;"><strong style="color:var(--orange);">Status: MVP shipped. Public launch coming soon.</strong> B2B SaaS model, employee-owned data, private by default. Unlike ChatGPT, it maintains relationship context over time.</p>
+        <p style="font-size:14px;color:var(--w50);line-height:1.7;margin-bottom:20px;">For this role specifically: ReadRoom is proof that I can identify a workflow problem, scope a solution, integrate AI APIs, and ship a working product. That is the cycle Cloudflare needs for Revenue operations.</p>
+        <div class="tags">
+          <span class="tag">Anthropic API</span><span class="tag">Vanilla JS</span><span class="tag">Chart.js</span><span class="tag">AI agent design</span><span class="tag">MVP shipped</span><span class="tag">Public launch soon</span>
+        </div>
+      </div>
+      <div class="rr-screen fu">
+        <div class="rr-bar">
+          <div class="rr-dot" style="background:#FF5F57;"></div>
+          <div class="rr-dot" style="background:#FFBD2E;"></div>
+          <div class="rr-dot" style="background:#28C840;"></div>
+          <span class="rr-ttl">ReadRoom · Workplace Intelligence</span>
+          <span class="rr-soon">COMING SOON</span>
+        </div>
+        <div class="rr-body">
+          <div class="rr-hdr">People Directory · Revenue Team</div>
+          <div class="rr-row">
+            <div><div class="rr-name">Alex Chen · RevOps Lead</div><div class="rr-meta">Last contact: 2 days ago · 14 interactions</div></div>
+            <span class="rr-badge hot">Key</span>
+          </div>
+          <div class="rr-row">
+            <div><div class="rr-name">Sarah Park · AE, Enterprise</div><div class="rr-meta">Last contact: 5 days ago · 8 interactions</div></div>
+            <span class="rr-badge warm">Active</span>
+          </div>
+          <div class="rr-row">
+            <div><div class="rr-name">Marcus Liu · Sales Engineer</div><div class="rr-meta">Last contact: 12 days ago · 3 interactions</div></div>
+            <span class="rr-badge new">Warm</span>
+          </div>
+          <div class="rr-insight">
+            <div class="rr-il">AI Insight</div>
+            <div class="rr-it">Alex has asked about process documentation 3 times this month. Likely preparing for a RevOps audit. Recommend outreach before Thursday standup.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CLOUDFLARE -->
+<section class="sec">
+  <div class="inner">
+    <div class="eye">Why Cloudflare</div>
+    <h2 class="sh fu">Not a generic application.</h2>
+    <p class="sp fu">Three specific reasons this role is the right next step.</p>
+    <div class="why-grid fu">
+      <div class="wc">
+        <div class="wc-num">01</div>
+        <div class="wc-title">Revenue ops automation is where AI creates immediate enterprise value</div>
+        <div class="wc-body">Cloudflare powers 42% of the Fortune 500. Their Revenue org operates at a scale where manual process bottlenecks are expensive. <strong>AI automation of sales workflows is the highest-leverage use of the tools I have been building with.</strong> This is exactly the intersection I want to work at.</div>
+      </div>
+      <div class="wc">
+        <div class="wc-num">02</div>
+        <div class="wc-title">I have built operational infrastructure for enterprise programs from nothing. Twice.</div>
+        <div class="wc-body">At Tesla I built onboarding and operational playbooks from zero for 13 enterprise accounts. At Cal State I built a BI system serving 23 institutions. <strong>Cloudflare's Professional Services team needs someone who can map a process that does not exist yet.</strong> I have done that under pressure both times.</div>
+      </div>
+      <div class="wc">
+        <div class="wc-num">03</div>
+        <div class="wc-title">Cloudflare's mission is worth building a career around</div>
+        <div class="wc-body">Project Galileo has protected 2,400+ journalism and civil society organizations. The Athenian Project secures election infrastructure. <strong>This is not a recruiting line.</strong> It is the kind of company where the work matters beyond the internship itself, and that matters to me when choosing where to invest time.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <div class="cta-dots"></div>
+  <h2 class="cta-h">Build a better Revenue org.<br>Start here.</h2>
+  <p class="cta-p">I am available full-time for Fall 2026 and open to relocating to Austin. Ready to ship from day one.</p>
+  <div class="cta-btns">
+    <a href="mailto:pprachi1510@gmail.com" class="btn-blk">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+      pprachi1510@gmail.com
+    </a>
+    <a href="https://www.linkedin.com/in/prachi-eva/" target="_blank" class="btn-wht">LinkedIn</a>
+    <a href="https://github.com/pprachi15" target="_blank" class="btn-wht">GitHub</a>
+  </div>
+  <div class="cta-meta">
+    <span>Purdue MEM &apos;27</span>
+    <span>Ex-Tesla TPM</span>
+    <span>BS Computer Science</span>
+    <span><a href="tel:+19169373509">+1 (916) 937-3509</a></span>
+  </div>
+</section>
+
+<footer>
+  <span>Prachi (Eva) · <a href="mailto:pprachi1510@gmail.com">pprachi1510@gmail.com</a> · <a href="https://www.linkedin.com/in/prachi-eva/" target="_blank">linkedin.com/in/prachi-eva</a></span>
+  <span style="color:rgba(255,255,255,0.4);font-weight:500;">Made for Cloudflare · Sales PM Intern (AI Innovation) · Fall 2026</span>
+</footer>
+
+<script>
+// WebGL globe
+const canvas=document.getElementById('globe-canvas');
+const gl=canvas.getContext('webgl')||canvas.getContext('experimental-webgl');
+function resize(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;if(gl)gl.viewport(0,0,canvas.width,canvas.height);}
+resize();window.addEventListener('resize',resize);
+if(gl){
+  const vs=`attribute vec3 aP;attribute float aS;attribute float aA;uniform mat4 uM;varying float vA;void main(){gl_Position=uM*vec4(aP,1.);gl_PointSize=aS;vA=aA;}`;
+  const fs=`precision mediump float;varying float vA;uniform vec3 uC;void main(){vec2 c=gl_PointCoord-.5;if(dot(c,c)>.25)discard;gl_FragColor=vec4(uC,(1.-dot(c,c)*4.)*vA);}`;
+  function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);return x;}
+  const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,vs));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(p);gl.useProgram(p);
+  const aP=gl.getAttribLocation(p,'aP'),aS=gl.getAttribLocation(p,'aS'),aA=gl.getAttribLocation(p,'aA'),uM=gl.getUniformLocation(p,'uM'),uC=gl.getUniformLocation(p,'uC');
+  const N=3200,pos=[],sz=[],al=[];
+  for(let i=0;i<N;i++){const la=Math.acos(2*Math.random()-1)-Math.PI/2,lo=Math.random()*Math.PI*2;pos.push(Math.cos(la)*Math.cos(lo),Math.sin(la),Math.cos(la)*Math.sin(lo));sz.push(1.5+Math.random()*2);al.push(.3+Math.random()*.5);}
+  function buf(d){const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(d),gl.STATIC_DRAW);return b;}
+  const pb=buf(pos),sb=buf(sz),ab=buf(al);
+  function mat4(){return new Float32Array(16);}
+  function id(m){m.fill(0);m[0]=m[5]=m[10]=m[15]=1;return m;}
+  function pers(m,f,a,n,fa){const t=1/Math.tan(f/2);m.fill(0);m[0]=t/a;m[5]=t;m[10]=(fa+n)/(n-fa);m[11]=-1;m[14]=(2*fa*n)/(n-fa);return m;}
+  function mul(a,b){const r=mat4();for(let i=0;i<4;i++)for(let j=0;j<4;j++){r[i*4+j]=0;for(let k=0;k<4;k++)r[i*4+j]+=a[k*4+j]*b[i*4+k];}return r;}
+  function rY(m,a){const c=Math.cos(a),s=Math.sin(a),t=mat4();id(t);t[0]=c;t[2]=s;t[8]=-s;t[10]=c;return mul(m,t);}
+  function tr(m,x,y,z){const r=new Float32Array(m);r[12]=m[0]*x+m[4]*y+m[8]*z+m[12];r[13]=m[1]*x+m[5]*y+m[9]*z+m[13];r[14]=m[2]*x+m[6]*y+m[10]*z+m[14];r[15]=m[3]*x+m[7]*y+m[11]*z+m[15];return r;}
+  gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.clearColor(0,0,0,0);
+  let ang=0;
+  function draw(ts){
+    ang=ts*.0002;gl.clear(gl.COLOR_BUFFER_BIT);
+    const proj=pers(mat4(),.9,canvas.width/canvas.height,.1,100);
+    let mod=id(mat4());mod=rY(mod,ang);mod=tr(mod,0,0,-2.8);
+    gl.uniformMatrix4fv(uM,false,mul(proj,mod));gl.uniform3f(uC,.965,.51,.122);
+    gl.bindBuffer(gl.ARRAY_BUFFER,pb);gl.enableVertexAttribArray(aP);gl.vertexAttribPointer(aP,3,gl.FLOAT,false,0,0);
+    gl.bindBuffer(gl.ARRAY_BUFFER,sb);gl.enableVertexAttribArray(aS);gl.vertexAttribPointer(aS,1,gl.FLOAT,false,0,0);
+    gl.bindBuffer(gl.ARRAY_BUFFER,ab);gl.enableVertexAttribArray(aA);gl.vertexAttribPointer(aA,1,gl.FLOAT,false,0,0);
+    gl.drawArrays(gl.POINTS,0,N);requestAnimationFrame(draw);
+  }
+  requestAnimationFrame(draw);
+}
+
+// Fade
+const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis');}),{threshold:.08});
+document.querySelectorAll('.fu').forEach(el=>obs.observe(el));
+
+// Counters
+function animCounter(el){
+  const t=parseFloat(el.dataset.target),pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';
+  let s=0;const st=60,d=1800;
+  const tm=setInterval(()=>{s++;const e2=1-Math.pow(1-s/st,3),v=t*e2;el.textContent=pre+(Number.isInteger(t)?Math.round(v):v.toFixed(0))+suf;if(s>=st){el.textContent=pre+t+suf;clearInterval(tm);}},d/st);
+}
+const co=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting&&!x.target.dataset.a){x.target.dataset.a='1';animCounter(x.target);}}),{threshold:.5});
+document.querySelectorAll('.counter').forEach(el=>co.observe(el));
+</script>
+</body>
+</html>
